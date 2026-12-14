@@ -4,10 +4,10 @@
 
 | الفولدر | التطبيق | اللي جوّه |
 |---|---|---|
-| [`hato-post/`](hato-post/) | هتو بوست — برنامج نشر على كل صفحات الفيسبوك، ويندوز + أندرويد | سورس ويندوز ٣.٣.١ + سورس أندرويد ٢.١ |
-| [`company-app/`](company-app/) | شركة ميمو — برنامج المكتب متعدد الوكلاء (Electron) | سورس ٣.٢.٠ (نسخة تجربة) |
-| [`memo-store/`](memo-store/) | ميمو استور — تطبيق المحل (أندرويد) | مفيش سورس في الدرايف — التفاصيل جوّه |
-| [`app-factory/`](app-factory/) | مصنع التطبيقات — بناء APK من قالب | مفيش سورس — التفاصيل جوّه |
+| [`hato-post/`](https://github.com/hishoalsiregy-stack/memo-apps/tree/main/hato-post) | هتو بوست — برنامج نشر على كل صفحات الفيسبوك، ويندوز + أندرويد | سورس ويندوز ٣.٣.١ + سورس أندرويد ٢.١ |
+| [`company-app/`](https://github.com/hishoalsiregy-stack/memo-apps/tree/main/company-app) | شركة ميمو — برنامج المكتب متعدد الوكلاء (Electron) | سورس ٣.٢.٠ (نسخة تجربة) |
+| [`memo-store/`](https://github.com/hishoalsiregy-stack/memo-apps/tree/main/memo-store) | ميمو استور — تطبيق المحل (أندرويد) | مفيش سورس في الدرايف — التفاصيل جوّه |
+| [`app-factory/`](https://github.com/hishoalsiregy-stack/memo-apps/tree/main/app-factory) | مصنع التطبيقات — بناء APK من قالب | مفيش سورس — التفاصيل جوّه |
 
 ## ملاحظات
 
